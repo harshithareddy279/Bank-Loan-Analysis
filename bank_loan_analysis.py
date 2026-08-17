@@ -1,0 +1,28 @@
+import pandas as pd
+df = pd.read_csv("train_u6lujuX_CVtuZ9i.csv")
+print(df.head())
+print(df.shape)
+print(df.columns)
+print(df.info())
+print(df.isnull().sum())
+import matplotlib.pyplot as plt
+
+df["Loan_Status"].value_counts().plot(kind="bar")
+
+plt.title("Loan Status")
+plt.xlabel("Loan Approved")
+plt.ylabel("Count")
+plt.show()
+print(df.describe())
+print(df["Gender"].value_counts())
+plt.figure()
+df["Education"].value_counts().plot(kind="bar")
+plt.title("Education")
+plt.xlabel("Education")
+plt.ylabel("Count")
+plt.show()
+df["Property_Area"].value_counts().plot(kind="bar")
+plt.title("Property Area")
+plt.xlabel("Property Area")
+plt.ylabel("Count")
+plt.show()
