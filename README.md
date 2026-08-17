@@ -15,4 +15,4 @@ This project analyzes bank loan data using Python.
 - Property Area Analysis
 
 ## Author
-Amrutha Bourothu
+Desireddy Harshitha
